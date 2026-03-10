@@ -13,9 +13,7 @@ public class Main {
             if(myInput.equals(":q")) break;
             else{
                 String[] splittedString = myInput.split("");
-                for(String singleChar : splittedString){
-                    System.out.println(singleChar+", ");
-                }
+                System.out.println(String.join(", ", splittedString));
             }
         }
     }
